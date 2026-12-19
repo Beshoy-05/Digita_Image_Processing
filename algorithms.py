@@ -1,10 +1,3 @@
-"""
-Digital Image Processing Algorithms
-
-Each algorithm is implemented in its own function using NumPy / loops
-(no cv2.medianBlur, cv2.Sobel, etc.).
-"""
-
 import numpy as np
 from scipy import ndimage
 from sklearn.neighbors import KNeighborsClassifier
